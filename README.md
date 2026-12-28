@@ -69,8 +69,8 @@ With a grip like mine, the stock v4 gets in the way. When I lay my thumb flat to
 ![handling](docs/handling.jpg)
 
 So, for people who hold it this way, I also made a modified case that extends the front buttons all the way to the edge.
-The screw holes and so on are unchanged from v4, so printing only the top is enough. But the front wall disappears and it looks a little bare, so I made a bottom as well.  
-This extended-button case is compatible with v4, so you can use the case alone even with a small-btu arm, for example for a 34 mm ball.
+The screws go in from the bottom. Four of them are at the corners, in the same positions as small-btu v5 (the rounded version). One more is at the center of the front edge, where the front of the arm rests. The rubber feet also follow v5. How far you tighten the screws changes how the parts fit, so you can fine-tune the fit.  
+The top and the bottom are a set. You cannot mix them with the v4 top or bottom. The arm sits in the case the same way as in v4, so you can also use this case with a small-btu arm, for example for a 34 mm ball.
 
 Of the back buttons, only the one on your dominant-hand side is really usable. On a symmetrical trackball with a big ball, some buttons are bound to be awkward. But with a 55 mm ball, pressing a back button often means touching the ball too, which gets annoying. It costs the flat look of the beautiful v4 case, which is a hard trade-off, but I also made parts that raise the four back buttons.
 
@@ -86,5 +86,5 @@ See the [build guide](docs/BUILD.md).
 
 ## License
 Copyright (C) 2026 Kotaro WAJIKI  
-Based on ploopy-adept-small-btu v4, Copyright (C) Fabricio Bastian  
+Based on ploopy-adept-small-btu v4 and v5, Copyright (C) Fabricio Bastian  
 Licensed under the GNU General Public License v3.0

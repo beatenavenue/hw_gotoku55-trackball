@@ -18,7 +18,7 @@ Buying the Adept kit gets you all of the electronics.
 
 ### Mechanical parts
 - 55 mm ball
-- M2x10mm countersunk screws x4
+- M2x7mm countersunk screws x5
 - Ball supports (choose one)
   - SMR63ZZ ball bearings x3 (ball bearing version)
   - BTUs x3 (BTU version, see below)
@@ -53,6 +53,8 @@ Which parts you can get varies a lot by country and region, so first find out wh
 
 The parts must be printed in the right orientation. As a rule, the large flat face goes on the build plate.
 
+The GOTOKU case top needs supports. Under it there are blocks that rest on the bottom, at the front edge and beside the back of the arm, and their lower faces hang in the air when you print the top upside down.
+
 The arm parts also come as STEP files for metal printing. The GOTOKU case bottom also comes as a STEP file. The GOTOKU case top is STL only.
 
 `gotoku55-assembled` and `gotoku55-btu-assembled` show the GOTOKU case, an arm and a 55 mm ball, put together. They are for checking the look. They are not for printing.
@@ -85,6 +87,8 @@ If the fit is tight, check whether the bottom face of the print has flared out i
 
 If the ball does not track or the buttons do not press properly, the case may need adjusting.
 3D printed parts are not strong enough to be screwed together many times, so test that everything works before you drive the screws in.
+
+With the GOTOKU case, the screws go in from the bottom and cut their threads in the PLA top. Do not overtighten them. How far you tighten them changes how the parts fit, so tighten them while you check the buttons and the ball.
 
 ### Sharing your build
 An expensive trackball ball may reflect your room, or your face.
